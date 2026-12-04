@@ -32,7 +32,7 @@
   "devDependencies": {
     "@biomejs/biome": "^1.9.4",
     "supertest": "^7.0.0",
-    "vitest": "^2.1.8"
+    "vitest": "^4.1.11"
   },
   "type": "module",
   "engines": {
