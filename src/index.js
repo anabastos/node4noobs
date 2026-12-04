@@ -1,5 +1,5 @@
 import express from 'express';
-import logAccess from './middlewares/log-access';
+import logAccess from './middlewares/log-access.js';
 
 const app = express();
 
