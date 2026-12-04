@@ -1,103 +1,113 @@
 <p align="center">
   <a href="https://github.com/anabastos/node4noobs">
-    <img src="./assets/node.svg" alt="Logo">
+    <img src="./assets/node.svg" alt="Logo" height="120">
   </a>
 </p>
 
 <h3 align="center">
   Node4Noobs
   <br />
-  <a href="https://opensource.org/licenses/MIT">
-    <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License MIT">
-  </a>
+  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License MIT"></a>
+  <img src="https://img.shields.io/badge/node-22%20LTS-3c873a.svg" alt="Node 22 LTS">
+  <img src="https://img.shields.io/badge/ESM-import%2Fexport-95ff77.svg" alt="ESM">
 </h3>
 
 <p align="center">
-  <br />
-  <a href="#conteúdos"><strong>Explore a documentação »</strong></a>
-  <br />
-  <a href="https://github.com/anabastos/node4noobs/issues">Issues</a>
-  <br />
+  Do zero à API madura — com autenticação, banco, testes e deploy.<br />
+  <a href="#sumário">Sumário</a> · <a href="https://github.com/anabastos/node4noobs/issues">Issues</a>
 </p>
 
-## Introdução
-O tutorial do Node4noobs tem o objetivo de ensinar sobre o funcionamento do ecossistema Node.js e trabalhar na criação de um projeto passo-a-passo do zero até a estrutura de uma API madura com autenticação e testes automatizados fazendo uso das ferramentas mais atuais além de aprofundarmos nas funcionalides core do Node.js fazendo uma aplicação de linha de comando.
+## Por que esse tutorial existe
 
-O intuito é que pessoas com pouca experiência possam ter conceito o suficiente para se sentirem confiantes fazendo aplicações back-end production-ready.
+O tutorial ensina o ecossistema Node.js **fazendo**: um projeto de linha de comando pra entender o core
+e, depois, uma API que chega em produção com validação, autenticação, banco, testes automatizados,
+container e CI. Nada de "aqui está a sintaxe, boa sorte".
 
-### Pré requisitos
-Entendimento básico de linha de comando e javascript. Você pode ver outros 4noobs com esses conteúdos como o [javascript4noobs](https://github.com/ThiagoDellaNoce/javascript4noobs) ou o [zh4noobs](https://github.com/edersonferreira/zsh4noobs).
+Ferramental de 2026, não de 2016: **Node 22 LTS**, **ESM**, **Express 5**, **Zod**, **Prisma +
+PostgreSQL**, **Vitest + Supertest**, **Docker Compose**, **GitHub Actions** e **argon2** — com o
+alternativo (CommonJS, Jest, Mongoose) explicado quando faz sentido.
+
+### Pré-requisitos
+
+Linha de comando e JavaScript básico. Se faltar base, dá um pulo em
+[javascript4noobs](https://github.com/ThiagoDellaNoce/javascript4noobs) ou
+[zsh4noobs](https://github.com/edersonferreira/zsh4noobs).
 
 ### O que é Node.js?
-Node.js não é uma linguagem ou um framework mas sim é um ecossistema cross-platform para rodar Javascript gratuito e open source.
-Ele possíbilitou que o Javascript pudesse ser usado não apenas para rodar em navegadores como também para fazer Javascript server-side, mas atualmente é uma ferramenta essencial full-stack, ou seja, é usado para desenvolver aplicações front-end e back-end.
 
-1. Primeiros passos 
-    - [Sobre o node](./contents/primeiros-passos/sobre.md)
-    - [Instalação](./contents/primeiros-passos/instalacao.md)
-    - [NPM](./contents/primeiros-passos/npm.md)
-    - [Módulos](./contents/primeiros-passos/modulos.md)
-    - [Configurações iniciais](./contents/primeiros-passos/config.md)
+Não é linguagem nem framework: é um ecossistema cross-platform pra rodar JavaScript fora do navegador —
+com I/O assíncrono, biblioteca padrão grande e o `npm` do lado. Hoje é usado nos dois lados (front e back).
 
-2. Projeto de Linha de comando
-  - [Setup]()
-  - [File system Buffer Streams]()
-  - [Path]()
-  - [OS]()
+## Sumário
 
-3. Assincronismo
-  - [Event loop]()
-  - [Operações bloqueantes]()
-  - [Callbacks]()
-  - [Promises]()
-  - [Lidando com promises]()
-  - [Event-driven]()
+### 1. Primeiros passos
 
-4. Projeto de API
-  - 4.1. Arquitetura API
-      - [Básicos HTTP](./contents/api/arquitetura/http.md)
-      - [Express](./contents/api/arquitetura/express.md)
-      - [Rotas](./contents/api/arquitetura/rotas.md)
-      - [Config](./contents/api/arquitetura/config.md)
-      - [Middlewares](./contents/api/arquitetura/middlewares.md)
-      - [Controllers](./contents/api/database/mongoose.md)
-  - 4.2. Database
-      - [Mongoose]()
-      - [Models]()
-      - [Prisma]()
-  - 4.3. Testing
-      - [Unit testing]()
-      - [Integration testing]()
-  - 4.4. Auth
-      - [JWT]()
-      - [Password middleware]()
-      - [Login]()
-      - [Guards]()
-      - [Services]()
-  - 4.5. Melhorando a experiência
-      - [Swagger]()
-      - [Hooks]()
-      - [Typescript]()
-      - [Prisma]()
-      - [NestJS]()
+- [O que é Node.js](./contents/primeiros-passos/sobre.md)
+- [Instalação](./contents/primeiros-passos/instalacao.md)
+- [NPM](./contents/primeiros-passos/npm.md)
+- [Módulos](./contents/primeiros-passos/modulos.md)
+- [Configurações iniciais](./contents/primeiros-passos/config.md)
+- [Estrutura de um projeto](./contents/primeiros-passos/estrutura.md) — `src/`, camadas, `.env`, scripts
+- [Event loop](./contents/primeiros-passos/event-loop.md)
 
-5. Advanced Node / Tools
-    - [Scaling]()
-    - [Node.js via docker](./contents/more/docker.md)
-    - [Console](./contents/more/console.md)
-    - [NPX](./contents/more/npx.md)
+### 2. Projeto de API
+
+**2.1 Arquitetura**
+
+- [Básicos de HTTP](./contents/api/arquitetura/http.md)
+- [Express](./contents/api/arquitetura/express.md)
+- [Rotas](./contents/api/arquitetura/rotas.md)
+- [Config](./contents/api/arquitetura/config.md)
+- [Middlewares](./contents/api/arquitetura/middlewares.md)
+- [Controllers](./contents/api/arquitetura/controllers.md)
+- [Validação com Zod](./contents/api/arquitetura/validacao.md)
+
+**2.2 Banco de dados**
+
+- [Mongoose (MongoDB)](./contents/api/database/mongoose.md)
+- [Prisma + PostgreSQL](./contents/api/database/prisma.md)
+
+**2.3 Autenticação**
+
+- [Login, JWT e senha com argon2](./contents/api/autenticacao.md)
+
+**2.4 Testes**
+
+- [Vitest + Supertest](./contents/api/testes.md)
+
+**2.5 Rodando e publicando**
+
+- [Docker Compose: app, banco e adminer](./contents/more/docker-compose.md)
+- [CI com GitHub Actions](./contents/more/ci.md)
+- [Deploy: do compose local pro servidor](./contents/more/deploy.md)
+
+### 3. Node no dia a dia
+
+- [Console](./contents/more/console.md)
+- [NPX](./contents/more/npx.md)
+- [Node.js via Docker](./contents/more/docker.md)
+
+### 4. Roadmap (o que ainda falta)
+
+Issues abertas, contribuição bem-vinda:
+
+- [ ] Projeto de linha de comando (file system, streams, path, os)
+- [ ] Promises, callbacks e async/await a fundo
+- [ ] TypeScript num projeto Node
+- [ ] Documentação de API com Swagger/OpenAPI
+- [ ] NestJS (quando faz sentido sair do Express)
+- [ ] Escala: cluster, workers, filas
 
 ## Quero contribuir
 
-Para contribuir com esse projeto maravilhoso, você:
+1. Faça um fork do repositório
+2. Crie um branch com o padrão `feature/commit-maneiro`
+3. Escreva o conteúdo **completo** (sem "TODO" e sem "em breve")
+4. Abra um pull-request explicando o que entrou
+5. Espera a revisão — e tchadam, tá pronto o sorvetinho ✨
 
-1. Precisará criar um fork deste repositório
-2. Criar um branch com o padrão: `feature/commit-maneiro`
-3. Criar seu conteúdo maravilhoso nesta branch
-4. Criar um pull-request neste repositório lindo
-5. Esperar a avaliação do mesmo
-
-E tchadam! Tá pronto o sorvetinho ✨
+Cada capítulo segue o mesmo formato: o que você vai saber fazer → pré-requisitos → conteúdo em seções →
+**erros comuns** → **resumo** → **próximo passo**.
 
 ## Contribuidores
 
@@ -108,8 +118,6 @@ E tchadam! Tá pronto o sorvetinho ✨
 
 ## Autores
 
-- **Ana Luiza Portello Bastos (anabastos)** - _Software Engineer & Member of He4rt Developers_ [Twitter](https://twitter.com/naluhh)
+- **Ana Luiza Portello Bastos (anabastos)** — _Software Engineer & Member of He4rt Developers_ · [Twitter](https://twitter.com/naluhh)
 
-<p align="center">
-  Made with 💜
-</p>
+<p align="center">Made with 💜</p>

@@ -95,7 +95,7 @@ Outro exemplo prático é a criação de um middleware que é executado toda vez
 
 Para isso, vamos:
 
-- Utilizar o módulo externo `node-color-log` para apresentar as mensagens. Este módulo foi apresentado neste tutorial [Módulos](../1-primeiros-passos/modulos.md)
+- Utilizar o módulo externo `node-color-log` para apresentar as mensagens. Este módulo foi apresentado neste tutorial [Módulos](../../primeiros-passos/modulos.md)
 - Criar um arquivo e definir a função de middleware;
 - Utilizar o objeto `req` para pegar informações da requisição (como method HTTP, endpoint de acesso e host) e exibir no log;
 - E também utilizaremos a função `next` para que depois de exibir o log de acesso, a aplicação chame o próximo middleware da pilha.

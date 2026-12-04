@@ -4,7 +4,7 @@ O **Express** é um micro framework para gerenciamento de rotas, para entender c
 
 ## 2.1 Hello World
 
-Primeiramente use os conhecimentos adquiridos na seção anterior para criar um projeto vazio com o npm. Caso não tenha lido a seção anterior [clique aqui](../1-primeiros-passos/npm.md).
+Primeiramente use os conhecimentos adquiridos na seção anterior para criar um projeto vazio com o npm. Caso não tenha lido a seção anterior [clique aqui](../../primeiros-passos/npm.md).
 
 Agora com o nosso projeto criado e com o express instalado após rodar o comando `npm i express` no diretório do nosso projeto, na sequência basta abrir seu editor de código e começar a codar :)
 

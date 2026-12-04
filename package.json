@@ -2,9 +2,12 @@
   "name": "node4noobs",
   "version": "1.0.0",
   "description": "Ensinar sobre o funcionamento do ecossistema Node.js e trabalhar na criação de um projeto passo-a-passo do zero até a estrutura de uma API madura ",
-  "main": "src1/server.js",
   "scripts": {
-    "start": "nodemon --exec babel-node src/index.js"
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "vitest run",
+    "lint": "biome check .",
+    "format": "biome format --write ."
   },
   "repository": {
     "type": "git",
@@ -27,10 +30,13 @@
     "node-color-log": "^5.1.0"
   },
   "devDependencies": {
-    "@babel/cli": "^8.0.1",
-    "@babel/core": "^8.0.1",
-    "@babel/node": "^8.0.1",
-    "@babel/preset-env": "^8.0.2",
-    "nodemon": "^3.1.14"
-  }
+    "@biomejs/biome": "^1.9.4",
+    "supertest": "^7.0.0",
+    "vitest": "^2.1.8"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "src/index.js"
 }
